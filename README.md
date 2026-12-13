@@ -24,12 +24,12 @@ Draw and edit map areas — coverage zones, delivery boundaries, geofences — d
 | Package | Laravel     | Laravel Nova | PHP   |
 |---------|-------------|--------------|-------|
 | `2.x`   | 12.x        | 5.0+         | 8.2+  |
-| `2.x`   | 13.x        | 5.8+         | 8.3+  |
+| `2.x`   | 13.x        | 5.12.1+      | 8.3+  |
 | `1.x`   | 9.x – 11.x  | 4.x or 5.x   | 8.1+  |
 
 You also need a Google Maps API key with the **Maps JavaScript API** enabled.
 
-The `main` branch tracks the `2.x` line (Laravel 12/13). The `1.x` branch is the maintenance line for Laravel 9–11. Laravel 13 requires Nova 5.8.0 or newer.
+The `main` branch tracks the `2.x` line (Laravel 12/13). The `1.x` branch is the maintenance line for Laravel 9–11. Laravel 13 requires Nova 5.12.1 or newer: older Nova releases crash on Laravel 13.44+, and every earlier Laravel 13 release has known security advisories.
 
 > [!IMPORTANT]
 > Versions **≤ 2.0.1** and **≤ 1.1.0** no longer work — Google removed the Maps JavaScript API drawing library they relied on ([details](https://github.com/jamesil/nova-google-polygon/issues/40)). Use **2.1+** (Laravel 12/13) or **1.2+** (Laravel 9–11), which draw with [Terra Draw](https://terradraw.io) instead. Your stored data is unchanged, so upgrading is drop-in.
